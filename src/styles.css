@@ -1,0 +1,332 @@
+
+
+:root {
+  --bg: #F1E3D3;
+  --card: #d5bba9;
+  --text: #584738;
+  --muted: #b59f8c;
+  --brand: #ddbea9;
+  --ring: #664E44;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.5;
+  font-size:16px;
+}
+a{color:var(--brand)}
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible{
+  outline:3px solid var(--ring);
+  outline-offset:3px;
+}
+header, nav, main, footer{display:block}
+.container{max-width:1100px;margin:auto;padding:1rem}
+nav ul{display:flex;gap:.75rem;list-style:none;padding:0;margin:0}
+nav a[aria-current="page"]{text-decoration:underline}
+.card{
+  background:var(--card);
+  border:1px solid #1e293b;
+  border-radius:12px;
+  padding:1rem;
+}
+.card img {
+  width: 100%; 
+  height: 200px; 
+  object-fit: cover; 
+}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem}
+button{
+  background:#664E44;
+  color:var(--bg);
+  border:0;
+  border-radius:10px;
+  padding:.6rem .9rem;
+  cursor:pointer;
+}
+button:hover{filter:brightness(1.1)}
+.skip-link{
+  position:absolute;
+  left:-9999px;
+  top:auto;
+  width:1px;
+  height:1px;
+  overflow:hidden;
+}
+.skip-link:focus{
+  position:static;
+  width:auto;
+  height:auto;
+  margin:8px;
+  display:inline-block;
+  background:#111;
+  color:#fff;
+  padding:.4rem .6rem;
+  border-radius:8px;
+}
+main{min-height:60vh}
+img{max-width:100%; height:auto}
+@media (prefers-reduced-motion: reduce){
+  *{animation:none !important; transition:none !important}
+}
+
+.hero-container {
+  background-color: var(--brand);
+  color: var(--text);
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.hero-container h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 3.5em;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.hero-container p {
+  font-family: 'Lato', sans-serif;
+  font-size: 1.2em;
+  max-width: 600px;
+  margin: auto;
+  line-height: 1.6;
+}
+
+.cta-button {
+  background-color: var(--ring);
+  color: #fff;
+  padding: 15px 30px;
+  font-size: 1.1em;
+  border-radius: 50px;
+  margin-top: 30px;
+  border: none;
+  cursor: pointer;
+}
+
+.cta-button:hover {
+  background-color: var(--muted);
+}
+
+.about-section {
+  padding: 60px 20px;
+  background-color: var(--bg);
+  color: var(--text);
+  text-align: center;
+}
+
+.about-section h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.8em;
+  margin-bottom: 30px;
+  color: var(--text);
+  text-align: left;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.about-section p {
+  font-family: 'Lato', sans-serif;
+  font-size: 1.1em;
+  line-height: 1.8;
+  margin-bottom: 20px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.stats-grid {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin-top: 50px;
+  margin-bottom: 80px;
+  flex-wrap: wrap;
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.stat-item h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 3em;
+  color: var(--brand);
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.stat-item p {
+  font-family: 'Lato', sans-serif;
+  font-size: 1.1em;
+  color: var(--text);
+  margin: 0;
+}
+
+.visual-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+}
+
+.circle {
+  width: 300px;
+  height: 300px;
+  background-color: var(--card);
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.circle img {
+  width: 100%; 
+  height: 100%; 
+  object-fit: cover; 
+}
+
+.circle .integrated-content {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  font-size: 0.9em;
+  color: var(--text);
+  background-color: rgba(0, 0, 0, 0.1);
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.products-section {
+  text-align: center;
+}
+
+.products-header {
+  margin-bottom: 50px;
+}
+
+.products-header h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.8em;
+  color: var(--text);
+}
+
+.products-header p {
+  font-family: 'Lato', sans-serif;
+  font-size: 1.1em;
+  max-width: 600px;
+  margin: auto;
+  line-height: 1.6;
+}
+
+/* Estilos para la sección de Contacto */
+.contact-section {
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+.contact-section h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.8em;
+  text-align: center;
+}
+
+.contact-description {
+  font-family: 'Lato', sans-serif;
+  text-align: center;
+  margin-bottom: 40px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.contact-info {
+  background-color: var(--card);
+  padding: 2rem;
+  border-radius: 12px;
+  max-width: 600px;
+  margin: 0 auto 2rem auto;
+}
+
+.contact-info h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.8em;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.contact-info ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  font-family: 'Lato', sans-serif;
+  font-size: 1.1em;
+}
+
+.info-item .icon {
+  font-size: 1.5em;
+  margin-right: 15px;
+  color: var(--brand); /* Usa el color de marca para los iconos */
+}
+
+/* Estilos para el formulario */
+.form-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+  border: none; /* Quitamos el borde para que solo tenga el color de fondo */
+  padding: 1.5rem;
+}
+
+.form-field label {
+  font-family: 'Lato', sans-serif;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: var(--text);
+}
+
+.form-field input,
+.form-field textarea {
+  border: 1px solid var(--muted);
+  border-radius: 8px;
+  padding: 0.75rem;
+  background-color: var(--bg); /* Un color de fondo para los campos de entrada */
+  color: var(--text);
+  font-family: 'Lato', sans-serif;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+  outline: 3px solid var(--ring);
+  outline-offset: 3px;
+}
+
+.submit-button {
+  width: 100%;
+  padding: 1rem;
+  font-size: 1.2em;
+  background-color: #664E44; /* Mantiene el color del botón que tenías */
+  color: var(--bg);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.submit-button:hover {
+  filter: brightness(1.1);
+}
